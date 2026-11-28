@@ -1,0 +1,14 @@
+# Direct dependencies inferred from the research scripts.
+# Versions are intentionally not presented as a validated historical lockfile.
+torch
+torch-geometric
+transformers
+accelerate
+datasets
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+tqdm

@@ -43,8 +43,7 @@ lightning_logs/
 *.toc
 *.synctex.gz
 
-# Local documentation and data exports
-*.md
+# Local data exports (project documentation is version controlled)
 *.csv
 *.jsonl
 *.parquet
@@ -55,3 +54,8 @@ lightning_logs/
 .env.*
 .DS_Store
 Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
